@@ -5,4 +5,4 @@ Welcome to the btrfs-sxbackup wiki!
 * `setuptools`
 * `sphinx`
 * `sphinxcontrib-manpage`
-* `sphinx-sphinxcontrib-autoprogram`
+* `sphinxcontrib-autoprogram`
